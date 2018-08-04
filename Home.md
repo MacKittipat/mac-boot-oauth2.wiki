@@ -6,6 +6,8 @@
 * **Authorization Server** : Server which managing authorization and create token
 * **Client** : Web, Mobile Application that require protected resource
 
+![](https://github.com/MacKittipat/macoauth2/blob/master/resource/Overview.png)
+
 ## Grant Type
 * **authorization_code** : Redirect to Facebook, Google to authorize and then redirect back with authorization code.
 * **implicit** : Similar to `authorization_code` but for client app that cannot store client secret such as JS app.
