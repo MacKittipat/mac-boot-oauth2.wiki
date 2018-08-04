@@ -12,3 +12,7 @@
 * **password** : Require user credential to authorize in Authorization server.
 * **client_credentials** : For server to server authorization. Not require user credential.
 * **refresh_token**
+
+## Reference 
+* https://www.slideshare.net/aaronpk/an-introduction-to-oauth-2/48-aaronpkoauth2_aaronpk
+* https://www.slideshare.net/prabathsiriwardena/api-security-patterns-and-practices
